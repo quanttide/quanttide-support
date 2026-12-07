@@ -4,6 +4,8 @@
 
 ### 变更
 
+- 两端按惯例补齐 site / lite 端：`apps/qtsupport` 新增 `src/lite`（客户轻端，`lite/v0.1.0` 已发，lite.support.quanttide.com）；`apps/qtcloud-support` 新增 `src/site`（对外展示）与 `src/lite`（轻端），两者 tag 已打，基建待建；`AGENTS.md` 两端条补站址
+
 - 两端定位梳理：`apps/qtsupport` 是货架（用户为外部客户），`apps/qtcloud-support` 是库存（用户为内部支持人员）；`AGENTS.md` 补「两端：货架与库存」与内外部划界，`README.md` 子模块表同步
 - 认知改写：档案 = 去重后的问答库，进档案两条路（慢路=确认过的日志带背书，快路=原始问答去重标未确认）；`data/profile`、`data/journal`、领域认知同步改写，条目字段四样改六样（加来源与置信）
 - `CONTRIBUTING.md` 新增：提交规则、子模块纪律与人机协作流程从 `AGENTS.md` 分解而来；`AGENTS.md` 保留领域认知、边界与越界禁令

@@ -28,8 +28,8 @@
 
 ### 两端：货架与库存
 
-- **`apps/qtsupport` 是货架，用户是外部客户。** 只摆已确认的成品（解决方案、常见问题、案例），客户在这里取用、把新问题提进来。
-- **`apps/qtcloud-support` 是库存，用户是内部支持人员。** 工单、工作日志、解决方案提炼都发生在这一侧，不对客户开放。
+- **`apps/qtsupport` 是货架，用户是外部客户。** 只摆已确认的成品（解决方案、常见问题、案例），客户在这里取用、把新问题提进来。站：`support.quanttide.com`（门户）、`lite.support.quanttide.com`（轻端）。
+- **`apps/qtcloud-support` 是库存，用户是内部支持人员。** 工单、工作日志、解决方案提炼都发生在这一侧，不对客户开放。站：`support.cloud.quanttide.com`（对外展示）、`lite.support.cloud.quanttide.com`（内部轻端）。
 - 资产流向单向：库存里经客户确认的解决方案上架到货架；货架不生产资产。
 
 ## 工程纪律
