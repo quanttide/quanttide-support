@@ -6,8 +6,8 @@
 
 | 路径 | 仓库 | 说明 |
 |---|---|---|
-| `apps/qtcloud-support` | [qtcloud-support](https://github.com/quanttide/qtcloud-support) | 量潮客户支持云 |
-| `apps/qtsupport` | [qtsupport](https://github.com/quanttide/qtsupport) | 量潮客户支持官网（support.quanttide.com） |
+| `apps/qtcloud-support` | [qtcloud-support](https://github.com/quanttide/qtcloud-support) | 量潮客户支持云——内部工作台（库存：资产的生产与存放） |
+| `apps/qtsupport` | [qtsupport](https://github.com/quanttide/qtsupport) | 量潮客户支持官网——对外门户（货架：已确认资产的上架与取用，support.quanttide.com） |
 | `packages/quanttide-support-toolkit` | [quanttide-support-toolkit](https://github.com/quanttide/quanttide-support-toolkit) | 客户支持标准库 |
 | `examples/quanttide-support-lab` | [quanttide-support-lab](https://github.com/quanttide/quanttide-support-lab) | 客户支持实验室 |
 | `data/context` | [quanttide-context-of-customer-support](https://github.com/quanttide/quanttide-context-of-customer-support) | 客户支持语境 |
