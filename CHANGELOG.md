@@ -2,6 +2,11 @@
 
 ## [Unreleased]
 
+### 移除
+
+- `apps/qtsupport` 子模块移除并下线：仓库已转移到 `quanttide-archive/qtsupport`（archived），`support.quanttide.com` 与 `lite.support.quanttide.com` 两条 CDN/域名记录与 `qtsupport-site`、`qtsupport-lite` 两个桶拆除；对外提交与取用一律经 `apps/qtcloud-support` 的 provider 接口接入，不另立面客门户
+- 口径随之改：工单由外部提交、内部可代填（代填是权限不是端位），本仓只有一个应用仓与一个提交面，`AGENTS.md` 的「两端：货架与库存」一节改写为「端位：数据面一个仓」
+
 ### 变更
 
 - 两端按惯例补齐 site / lite 端：`apps/qtsupport` 新增 `src/lite`（客户轻端，`lite/v0.1.0` 已发，lite.support.quanttide.com）；`apps/qtcloud-support` 新增 `src/site`（对外展示，support.cloud.quanttide.com）与 `src/lite`（轻端，lite.support.cloud.quanttide.com），各发 `site/v0.1.0`、`lite/v0.1.0`；`AGENTS.md` 两端条补站址

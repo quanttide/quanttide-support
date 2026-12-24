@@ -17,20 +17,20 @@
 
 - 客户档案（客户知识本身）归 `quanttide-customer` 域，本域是写入者之一，不另起炉灶。
 - 给客户的知识（FAQ/教程/案例）落本域 `docs/`（tutorial/gallery/handbook）。
-- 内外部按用户划界：面向外部客户的功能落 `qtsupport`，面向内部人员的工作面落 `qtcloud-support`，同一个界面不混两种用户。
+- **提交面只有一个，用户不按界面分**：工单由外部提交，内部也可代外部提交（代填是权限，不是另一个端位）；对外走 `apps/qtcloud-support` 的 provider 接口，各系统直接接入，**不另立面向客户的门户站**。原货架 `qtsupport` 已下线并归档到 `quanttide-archive`。
 - 不清楚内容归属时，先问"这是支持过程沉淀的资产，还是客户的事实档案"。
 
 ### 结构
 
-- 本仓库：领域骨架（1 主 + 20 子），`apps/` 下两端分货架与库存（见下），`data/`×11 与 `docs/`×6 是资产位。
+- 本仓库：领域骨架（1 主 + 20 子），`apps/` 下只有 `qtcloud-support` 一个应用仓，`data/`×11 与 `docs/`×6 是资产位。
 - 三个资产位已冷启动：`data/journal`（工单日志怎么记）、`data/profile`（解决方案怎么提炼）、`data/brochure`（对外口径），各自的规矩见各子仓 `AGENTS.md`。
 - 应用侧的开发原则见 `apps/qtcloud-support/docs/dev-guide/`，用户视角见 `docs/user-guide/`。
 
-### 两端：货架与库存
+### 端位：数据面一个仓
 
-- **`apps/qtsupport` 是货架，用户是外部客户。** 只摆已确认的成品（解决方案、常见问题、案例），客户在这里取用、把新问题提进来。站：`support.quanttide.com`（门户）、`lite.support.quanttide.com`（轻端）。
-- **`apps/qtcloud-support` 是库存，用户是内部支持人员。** 工单、工作日志、解决方案提炼都发生在这一侧，不对客户开放。站：`support.cloud.quanttide.com`（对外展示）、`lite.support.cloud.quanttide.com`（内部轻端）。
-- 资产流向单向：库存里经客户确认的解决方案上架到货架；货架不生产资产。
+- **`apps/qtcloud-support` 是唯一的数据面与提交面**，用户既含内部支持人员，也含经接口接入的外部提交方。站：`support.cloud.quanttide.com`（对外展示）、`lite.support.cloud.quanttide.com`（内部轻端）；接口：`https://api.quanttide.com/qtcloud-support`。工单、工作日志、解决方案提炼都发生在这一侧。
+- 站只是可能的展现面之一，门户与客户自助站不做；问答对外取用经同一套接口（`qtsupport` 从 2026-12 起已下线，不再有第二条漏斗）。
+- 资产流向单向：经客户确认的解决方案可对外发布（经接口或站），展现面不生产资产。
 
 ## 工程纪律
 
